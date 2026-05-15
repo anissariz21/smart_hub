@@ -6,7 +6,7 @@ use App\Http\Controllers\Api\EquipmentController;
 use Illuminate\Support\Facades\Route;
 
 // Public routes (no auth)
-Route::post('/login', [AuthController::class, 'login']);
+Route::post('/login', [AuthController::class, 'login'])->name('login');
 
 // Protected routes (Sanctum token)
 Route::middleware('auth:sanctum')->group(function () {
